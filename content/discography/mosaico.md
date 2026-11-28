@@ -13,5 +13,5 @@ bandcamp_url: "https://isladesierta.bandcamp.com/album/mosaico"
 spotify_url: "https://open.spotify.com/album/0xkeCxjYb2f3hKQNvfvtXn"
 youtube_url: "https://music.youtube.com/playlist?list=OLAK5uy_kF5cZbOOft71y4SdcY4P6l6G62w1gVCu0&si=8LD-_HFMKu3HEec7&drli=1"
 apple_url: "https://music.apple.com/us/album/mosaico/6828530040"
-bandcamp_embed: '<iframe style="border: 0; width: 350px; height: 470px;" src="https://bandcamp.com/EmbeddedPlayer/album=1002658623/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" seamless><a href="https://isladesierta.bandcamp.com/album/mosaico">Mosaico by Julián Mekler, Wes Georgiev, Martín Freiberg, Lucas Goicoechea</a></iframe>'
+bandcamp_embed: '<iframe style="border: 0; width: 350px; height: 470px;" src="https://bandcamp.com/EmbeddedPlayer/album=1002658623/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/transparent=true/" seamless><a href="https://isladesierta.bandcamp.com/album/mosaico">Mosaico by Julián Mekler, Wes Georgiev, Martín Freiberg, Lucas Goicoechea</a></iframe>'
 ---
